@@ -1,0 +1,21 @@
+.userForm {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  background-color: blue;
+  color: white;
+  cursor: pointer;
+}
